@@ -218,8 +218,9 @@ void led0_task(void *pvParameters)
 			
 			
 //				FLASH_ReadWord(0x0802F800,xx,8); 
-//							printf("Received: %d, %d, %d, %d, %d, %d, %d, %d\n",
-//				xx[0], xx[1], xx[2], xx[3], xx[4], xx[5], xx[6], xx[7]);
+							printf("Received:mmzht");
+
+
 			
         vTaskDelay(500);
     }
